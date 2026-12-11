@@ -1,5 +1,6 @@
 ## Hi there I'm Robert 👋
-### Illinois Engineer (Software) that loves to learn, write code, and delight customers.  I-L-L! I-N-I!  Prev. HARVARD.  Based in SF Bay Area.
+### Illinois Engineer (Software) that loves to learn, write code, and delight customers.  I-L-L! I-N-I!
+### Prev. HARVARD.  Based in SF Bay Area.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robhernandez5)
 [![Profile Views](https://komarev.com/ghpvc/?username=rhernandez513&label=Profile%20views&color=0e75b6&style=flat)]()
 
